@@ -1,0 +1,38 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Konto ist für diese Region bereits eingerichtet",
+            "reauth_successful": "Erneute Anmeldung erfolgreich"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "country_code": "Land",
+                    "password": "Passwort",
+                    "username": "Benutzername"
+                },
+                "data_description": {
+                    "country_code": "Bei der Anmeldung in der AiDot-App ausgewähltes Land",
+                    "password": "Passwort für die Anmeldung in der AiDot-App",
+                    "username": "Konto für die Anmeldung in der AiDot-App"
+                }
+            },
+            "reauth_confirm": {
+                "title": "Erneut anmelden",
+                "data": {
+                    "password": "Passwort",
+                    "username": "Benutzername"
+                },
+                "data_description": {
+                    "password": "Passwort",
+                    "username": "Benutzername"
+                },
+                "description": "Gib zur erneuten Anmeldung deine Zugangsdaten ein."
+            }
+        }
+    }
+}
